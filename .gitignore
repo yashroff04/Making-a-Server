@@ -1,0 +1,32 @@
+# Firmware secrets (WiFi/MQTT credentials)
+firmware/include/config.h
+
+# PlatformIO build artifacts
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code per-machine settings (paths and allowlist specific to this PC).
+# The team-shared sibling .claude/settings.json (if any) stays tracked.
+.claude/settings.local.json
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Mosquitto logs/data if accidentally placed here
+*.log
+mosquitto.db
+
+# Local broker persistence + log contents (see mosquitto/mosquitto.conf).
+# Keep the dir tracked (.gitkeep) so the broker has somewhere to write on a fresh clone.
+mosquitto/data/*
+!mosquitto/data/.gitkeep
